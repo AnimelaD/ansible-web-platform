@@ -1,0 +1,9 @@
+roles:
+
+  - name: geerlingguy.docker
+
+  - name: geerlingguy.nginx
+
+  - name: geerlingguy.jenkins
+
+  - name: geerlingguy.security

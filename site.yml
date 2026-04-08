@@ -1,0 +1,10 @@
+- hosts: webservers
+  become: yes
+
+  roles:
+
+    - geerlingguy.docker
+
+    - geerlingguy.nginx
+
+    - geerlingguy.jenkins
